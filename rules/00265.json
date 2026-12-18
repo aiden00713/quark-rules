@@ -13,7 +13,7 @@
             "descriptor": "(Landroid/content/pm/ApplicationInfo;)Ljava/lang/CharSequence;"
         }
     ],
-    "score": -0.81,
+    "score": -3.03,
     "label": [
         "applications",
         "collection"
